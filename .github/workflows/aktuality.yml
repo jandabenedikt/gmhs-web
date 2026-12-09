@@ -1,0 +1,45 @@
+# Po každé změně aktualit (data/aktuality.json, typicky uložení z editoru aktualit)
+# přegeneruje stránku o-nas/aktuality.html a boxy s aktualitami na úvodní stránce.
+# Ručně jde spustit v záložce Actions → „Aktuality“ → Run workflow.
+name: Aktuality
+
+on:
+  push:
+    paths:
+      - "data/aktuality.json"
+      - "aktuality_data.py"
+      - "tools/generuj_aktuality.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aktuality
+  cancel-in-progress: false
+
+jobs:
+  aktualizace:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Přegenerovat aktuality
+        run: python3 tools/generuj_aktuality.py
+
+      - name: Uložit změny
+        run: |
+          git add o-nas/aktuality.html index.html
+          if git diff --cached --quiet; then
+            echo "Stránky s aktualitami se nezměnily."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Aktualizace aktualit"
+          git pull --rebase
+          git push
