@@ -193,5 +193,17 @@
     "image": "aktualita-prijdte-na-koncert-s-mezinarodnim-obsazenim.jpg",
     "image_alt": "PLakát akce",
     "fb_url": "https://www.facebook.com/share/v/1AEFL49NcG/"
+  },
+  {
+    "slug": "tradicni-adventni-koncert-gmhs",
+    "category": [
+      "gymnazium",
+      "hudebni-skola"
+    ],
+    "date": "2026-12-15",
+    "title": "Tradiční Adventní koncert GMHS",
+    "excerpt": "Tradiční Adventní koncert Gymnázia a Hudební školy hlavního města Prahy.                                              Středa 16. 12., 19.00, Kostel Církve Československé husitské, Wuchterlova 5, P5 Dejvice.",
+    "body_html": "<p class=\"aktualita-text\">Ve středu 16. 12. Vás srdečně zveme na tradiční <strong>Adventní koncert </strong>Gymnázia a Hudební školy hlavního města Prahy. Představí se na něm převážná většina školních soborů, komorních uskupení a orchestrů. Hlavně ale zazní pohodová muzika a bude proudit čirá radost. Přijďte se zastavit a potěšit.</p>\n      <p class=\"aktualita-text\"><strong>Středa 16. 12., 19.00, Kostel Církve Československé husitské, Wuchterlova 5, P5 Dejvice.</strong></p>\n      <p class=\"aktualita-text\">Těším se na Vás 🙂</p>",
+    "image": "aktualita-tradicni-adventni-koncert-gmhs.jpg"
   }
 ]
