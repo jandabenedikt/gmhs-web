@@ -229,5 +229,17 @@
     "excerpt": "Tradiční Adventní koncert Gymnázia a Hudební školy hlavního města Prahy.                                              Středa 16. 12., 19.00, Kostel Církve Československé husitské, Wuchterlova 5, P5 Dejvice.",
     "body_html": "<p class=\"aktualita-text\">Ve středu 16. 12. Vás srdečně zveme na tradiční <strong>Adventní koncert </strong>Gymnázia a Hudební školy hlavního města Prahy. Představí se na něm převážná většina školních souborů, komorních uskupení a orchestrů. Hlavně ale zazní pohodová muzika a bude proudit čirá radost. Přijďte se zastavit a potěšit.</p>\n      <p class=\"aktualita-text\"><strong>Středa 16. 12., 19.00, Kostel Církve Československé husitské, Wuchterlova 5, P5 Dejvice.</strong></p>\n      <p class=\"aktualita-text\">Těšíme se na Vás 🙂</p>",
     "image": "aktualita-tradicni-adventni-koncert-gmhs.jpg"
+  },
+  {
+    "slug": "provozni-doba-skoly-v-dobe-vanocnich-prazdnin",
+    "category": [
+      "gymnazium",
+      "hudebni-skola"
+    ],
+    "date": "2026-12-21",
+    "title": "Provozní doba školy v době Vánočních prázdnin",
+    "excerpt": "Provozní doba školy v době Vánočních prázdnin",
+    "body_html": "<p class=\"aktualita-text\">Provozní doba školy v době Vánočních prázdnin</p>",
+    "image": "aktualita-provozni-doba-skoly-v-dobe-vanocnich-prazdnin.jpg"
   }
 ]
